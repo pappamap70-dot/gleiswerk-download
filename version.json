@@ -1,11 +1,11 @@
 {
-  "version": "0.15.1",
-  "notes": "Gleiswerk N 0.15.1 – Laserfläche\n\n- Neu in Werkstatt › Trasse & Stützen: „Laserfläche“ (Vorgabe 380 × 380 mm). Ist der Bogen größer als der Arbeitsbereich des Lasers, werden Trasse, Stützen und Spanten nur auf den Teil geplant, den der Laser erreicht — bei A3 sind das 380 × 297 mm. So ragt in der Laser-Software nichts mehr über den Schnittbereich hinaus.\n- Die SVG ist so groß wie diese Fläche; die Meldung in der Werkstatt nennt Bogen, Laserfläche und schneidbares Maß.",
-  "pub_date": "2026-11-21T18:41:43Z",
+  "version": "0.15.2",
+  "notes": "Gleiswerk N 0.15.2 – Trasse ohne Zacken\n\n- Behoben: Blieb zwischen zwei verbundenen Gleisen ein kleiner Restspalt (bis 1 mm), bekam die Trasse in der SVG an dieser Stelle einen Zacken. Der Spalt wird jetzt weich auf bis zu 6 cm beiderseits des Stoßes verteilt. Der Gleisplan selbst bleibt unverändert.\n- Trassen mit einem solchen Zacken bitte neu exportieren. Teile aus altem und neuem Export an der betroffenen Stelle nicht mischen, die Umrisse können um bis zu 1 mm abweichen.",
+  "pub_date": "2026-12-27T11:32:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQXBWWUR6d2t2UW9zU1pBeFBGRkl5dGpXcDg2Z2RtOERYNGMvOFFvOSt2TXdpWEIvTk81ZnV0dytiSGx0NmZLUUhyTStMQys2RlBsM29WM1VkVGlXRmErYnd4QXRXK3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mjg2NDE3CWZpbGU6R2xlaXN3ZXJrIE5fMC4xNS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1LjEKaUtUOEFFWFJtTHJnTjVVRm5HY2xyNFZoQmpNNXRVdHgxaWZzbjliS1VYUFRtdDQwUFpobkN3cUs0Q2ltanBNV25tanJPQlNHMmsvZE1yOWNidGlSQ3c9PQo=",
-      "url": "https://github.com/pappamap70-dot/gleiswerk-download/releases/download/v0.15.1/Gleiswerk.N_0.15.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQXBWWUR6d2t2UXBjRkVZMnhuWEp2S3FzdEtRN2U2clV2Y3pPRkl4WkNiSC9oQ3RvZ0pNeFNZWFhuKzFVYUhVNjlrUko3RWMwTkdhdWI1bmFMMGRxOWxBcXprU1dEcGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzcwOTk5CWZpbGU6R2xlaXN3ZXJrIE5fMC4xNS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE1LjIKSGZvakNHZDhXZXdiQ1R1RFRLT3d6K3cxMGZBYThqdmU5Y2hrWHBQcGJ3QTJUb2lHS0k2WlVRemJ4VlBaQldpVzVIdkpmSUxFVFV4ZjRRNmRpZmovQXc9PQo=",
+      "url": "https://github.com/pappamap70-dot/gleiswerk-download/releases/download/v0.15.2/Gleiswerk.N_0.15.2_x64-setup.exe"
     }
   }
 }
